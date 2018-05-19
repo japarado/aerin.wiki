@@ -23,5 +23,5 @@ Format: Django - Laravel Equivalent
 * Bad: 
 `from django.views.generic import *` 
 or 
-`from django.views.generic import ListView
-from django.views.generic import CreateView`
+`from django.views.generic import ListView'
+'from django.views.generic import CreateView`
