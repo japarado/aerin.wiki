@@ -18,7 +18,10 @@ Format: Django - Laravel Equivalent
 
 # Imports
 1. Avoid specific as well as wildcard imports (unless assurance of absolute usage and no duplication of imports is sure.
-* Good: `from django.views import generic`
-* Bad: `from django.views.generic import *` or 
+* Good: 
+`from django.views import generic`
+* Bad: 
+`from django.views.generic import *` 
+or 
 `from django.views.generic import ListView
 from django.views.generic import CreateView`
