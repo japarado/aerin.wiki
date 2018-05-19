@@ -13,15 +13,19 @@ Format: Django - Laravel Equivalent
 
 # Templates
 1. Avoid using too much logic in templates (make if statement blocks as small as possible, avoid nested loop iterations)
+
+# Commenting
+1. Use the # for single line comments 
+2. Use docstrings for longer and more comprehensive documentation 
 2. Place all template files within the **project root directory folder** named "templates"
 3. Name HTML template files according to their HTTP function (if possible)
 
 # Imports
 1. Avoid specific as well as wildcard imports (unless assurance of absolute usage and no duplication of imports is sure.
-* Good: 
+* Good:<br/>
 `from django.views import generic`
-* Bad: 
+* Bad: <br/>
 `from django.views.generic import *` 
 or 
-`from django.views.generic import ListView'
+`from django.views.generic import ListView' <br/>
 'from django.views.generic import CreateView`
